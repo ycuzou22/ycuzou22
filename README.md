@@ -10,7 +10,7 @@ ________________________________________________________________________________
 #### - Diplôme d'Expert en Cybersécurité RNCP Niveau 7
 ________________________________________________________________________________________
 ### Projet en Cours
-#### - Ytasty Crousty Boutique en ligne de nourriture
+#### - Iventaire-IT création d'une application de suivi de matériel
 ________________________________________________________________________________________
 ### Mes Surnoms
 #### - Yams  /  Yamamoto  /  Yamouk  /  YamYam  /  Cuzou
