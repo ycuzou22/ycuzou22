@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,40:7B2FF7,75:FF2E97,100:00F0FF&height=200&section=header&text=Yamao%20CUZOU&fontSize=62&fontColor=FFFFFF&fontAlignY=36&desc=Cybers%C3%A9curit%C3%A9%20%E2%80%A2%20DevSecOps%20%E2%80%A2%20GRC%20%E2%80%A2%20Full-Stack&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
 
 <a href="https://github.com/ycuzou22">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=00F0FF&center=true&vCenter=true&width=640&lines=%3E+whoami+%E2%86%92+Yams+%2F+Yamamoto+%2F+YamYam+%2F+Cuzou;%3E+M2+Expert+en+Cybers%C3%A9curit%C3%A9+%40+Ynov+Nantes;%3E+Pentest+%E2%80%A2+CTI+%E2%80%A2+Reverse+%E2%80%A2+CTF;%3E+Build+%E2%86%92+Secure+%E2%86%92+Ship+%F0%9F%9A%80;%3E+Mentor+%26+cr%C3%A9ateur+de+labos+cyber+%F0%9F%9B%A1%EF%B8%8F" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=00F0FF&center=true&vCenter=true&width=640&lines=%3E+whoami+%E2%86%92+Yams+%2F+Cuzou;%3E+M2+Expert+en+Cybers%C3%A9curit%C3%A9+%40+Ynov+Nantes;%3E+Pentest+%E2%80%A2+CTI+%E2%80%A2+Reverse+%E2%80%A2+CTF;%3E+Build+%E2%86%92+Secure+%E2%86%92+Ship+%F0%9F%9A%80;%3E+Mentor+%26+cr%C3%A9ateur+de+labos+cyber+%F0%9F%9B%A1%EF%B8%8F" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -32,7 +32,7 @@ yamao:
   vise:        GRC 🧭  |  DevSecOps ⚙️
   recherche:   CDI en cybersécurité
   approfondit: [Réseaux & Infra, Cybersécurité, IA]
-  surnoms:     [Yams, Yamamoto, Yamouk, YamYam, Cuzou]
+  surnoms:     [Yams, Cuzou]
 ```
 
 <!-- ═══════════════════════════  PROJECTS  ═══════════════════════════ -->
