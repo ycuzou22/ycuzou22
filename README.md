@@ -206,12 +206,15 @@ Application de **suivi du matériel informatique**, née de mes missions d'alter
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ycuzou22&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=FF2E97&icon_color=00F0FF&text_color=C9D1D9&ring_color=7B2FF7" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ycuzou22&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=FF2E97&text_color=C9D1D9" />
+<img width="100%" src="./profile-summary-card-output/radical/0-profile-details.svg" />
+
+<img height="180" src="./profile-summary-card-output/radical/3-stats.svg" />
+<img height="180" src="./profile-summary-card-output/radical/2-most-commit-language.svg" />
 
 <img src="https://streak-stats.demolab.com?user=ycuzou22&hide_border=true&background=0D1117&ring=7B2FF7&fire=FF2E97&currStreakNum=00F0FF&sideNums=00F0FF&currStreakLabel=FF2E97&sideLabels=C9D1D9&dates=8B949E" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ycuzou22&bg_color=0D1117&color=00F0FF&line=FF2E97&point=7B2FF7&area=true&area_color=7B2FF7&hide_border=true" />
+<img height="180" src="./profile-summary-card-output/radical/1-repos-per-language.svg" />
+<img height="180" src="./profile-summary-card-output/radical/4-productive-time.svg" />
 
 </div>
 
